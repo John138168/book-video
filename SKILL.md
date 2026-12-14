@@ -71,12 +71,42 @@ allowed-tools:
 
 ## 讲解片（用户明确要视频才做）
 
+### ★ 开工铁律：版式必须回源，不许凭记忆（2026-12-14 返工教训）
+这条线反复返工的根因，是凭 MEMORY.md 里互相矛盾的记录猜开头/片尾版式。**开工前第一步：回源看用户实际发布的抖音视频帧**，以真实画面为准，不要相信任何文字记录（包括本 skill 之外的 memory）。
+
+回源方法（已验证）：
+- 用户常直接发抖音链接（`douyin.com/user/self?modal_id=<id>`）。用 `alma iab goto <url>` 打开（内置浏览器已登录），sleep 5s。
+- 拿视频直链：`alma iab eval "(()=>{var a=performance.getEntriesByType('resource').map(e=>e.name).filter(u=>u.includes('douyinvod')&&u.includes('media-video-avc1')); return a[0]||''})()"`，再用 `alma iab download <url> --out <绝对路径>.mp4` 下载（blob: 直链下不了，必须走 performance resource 里的 http 直链；`--out` 用绝对路径）。
+- 抽帧：`ffmpeg -ss <秒> -i v.mp4 -frames:v 1 frame.png`，开头看 6s，片尾看 duration−2s。用 Read 工具目视。
+- 本线权威参考（2026-12-14 实帧核对）：`如何阅读一本书`(modal 7713967739441794367)、`思考，快与慢`(7714289987755232527)。抽帧图留在 `superforecasting-video/ref_ends/` 可复用。
+
+### 开头版式（真实定稿，覆盖此前所有"三行/76px/作者行"说法）
+- **两行、同一字号**：行1「把世界名著蒸馏成技能」/ 行2「今天，我们要蒸馏的书叫《书名》」，两行**字号完全一样**（粗体大字，约 56px，前后不搞大小区分）。
+- 书名**红色 #D34B3F + 下划线**，其余黑字 #1B1B1B，米白底 #F2F0EA。
+- **没有第三行、没有作者行、没有大小字号差异**。此前记的"三行 76/48/34px + 作者·身份·卖点"是臆造，作废。
+- 平滑淡入（power3.out），不要 steps() 逐字打字（用户嫌卡）。
+
+### 片尾版式（真实定稿，覆盖此前"这一集讲了N件事+tag卡"说法）
+- **只留内容本身三段**：主旨句 + 要点串 + 动作号召。通常：主旨句大字（可用红色）、一行要点串（· 分隔）、一行动作号召、底部一条红短线。
+- **没有**「这一集，讲了 N 件事」标题、**没有**红 tag 卡、**没有**编号列表、**没有**自指文案、**没有**版本/来源提示。
+- 片尾禁令：任何视频都不加「N 项能力，已蒸馏成一个 skill」「这本书，已经蒸馏成一个 skill」「N 项能力·随时可调」这类自指营销文案。
+
+### 配音（用户 2026-12-14 明确口径）
+- **只配开头一句**："把世界名著蒸馏成技能，今天我们要蒸馏的书叫《X》。"，用 Fish 音色 ID `698dc94a32354058b84ff2c5799b816b`（原生 API：`FISH_BASE_URL` 已含 `/v1`，端点拼 `/tts`，鉴权头 Authorization Bearer + X-API-Key 都带）。
+- **正文静音**——用户明确不要全集配音（"浪费钱"）。除非用户当次明确说要全集配音，否则只做开头一句。生成 intro-only 音轨（开头有声、正文 −91dB 静音）。
+
+### 制作流程与坑
 - 工程脚手架从已完成的 `*-video/` 复制（`package.json`/`hyperframes.json`/`meta.json`/`AGENTS.md`），用 `npx hyperframes init` 慢且易断。
 - **HyperFrames 头号坑**：运行时把 `.clip` 铺满全幅，定位必须写在 clip 的**子元素**上。写完用脚本扫一遍：凡是 `class="clip"` 的元素自身带 `position:absolute` 的就是雷，包一层子元素并把动画目标同步改。
-- 流程：`index.html`（root composition，挂各场景）→ `compositions/*.html`（每景六段式内容）→ `npx hyperframes check --json`（错误必须 0）→ `npx hyperframes snapshot --at ...` 出 contact sheet 目视排版 → `npx hyperframes render --quality delivery --format mp4 --fps 30 --output renders/<slug>.mp4 --skill hyperframes .`。
+- **RIA 卡动画坑**：每张 composition 必须 `var tl = gsap.timeline({paused:true}); tl.from(...); window.__timelines["<scene>"] = tl;`。**绝不能用全局 `gsap.from(...)` 不挂进注册时间轴**——渲染时元素停在 opacity:0，正文会整段消失。snapshot 抽帧能发现（正文空白）。
+- 流程：`index.html`（root composition，挂各场景）→ `compositions/*.html` → `npx hyperframes check --json`（错误必须 0）→ `npx hyperframes snapshot --at ...` 看 contact sheet → `npx hyperframes render --quality delivery --format mp4 --fps 30 --output renders/<slug>.mp4 --skill hyperframes .`。
 - 时长：用户不限时长就按要点清晰度定（本线 86s/90s/183s 都有）；用户说「不拖沓」就每景给足「机制→数字→边界→防御」，不注水。
-- **片尾禁令（用户明令）**：任何视频都不加「N 项能力，已蒸馏成一个 skill」「这本书，已经蒸馏成一个 skill」「N 项能力·随时可调」这类自指营销文案。片尾只留内容本身（主旨 + 要点 + 动作号召）。
-- 成片验：`ffprobe` 量时长/帧率/尺寸，ffmpeg 抽帧核对；写 `REVIEW.md` 记录内容核对与制作坑；`alma send file` 发用户。当前环境渲染无声（配乐目录为空），用户要配音/配乐再说。
+
+### 成片验收（必做，不能只看 check）
+- **必须 baseline + faststart**：`ffmpeg -c:v libx264 -profile:v baseline -level 4.0 -pix_fmt yuv420p -c:a aac -movflags +faststart`。High profile 用户播放器报 "Failed to load video"。
+- **文字改动必抽帧验**：从**成片**（不是 snapshot）抽开头/正文/片尾三帧，用 Read 目视文字真的显示了、字号/版式对了。
+- **音轨验**：`ffmpeg -af volumedetect` 确认开头有声（约 −15dB）、正文静音（−91dB）。
+- `ffprobe` 量时长/帧率/尺寸；写 `REVIEW.md`；`alma send file` 发用户。
 
 ## 交付清单（默认）
 
