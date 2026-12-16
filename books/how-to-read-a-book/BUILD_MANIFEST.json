@@ -1,0 +1,46 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\active-reading-check.md": "b65b9d3bf285a5490bc96ab0fe0f8e9a2b327997465d1f67e8e0b1efeaa4a32c",
+    "references\\capabilities\\argument-mapping.md": "b194dcbb3c02e613e28ea15350d4eaca17eba901d4922312fe94ce5295cbb659",
+    "references\\capabilities\\classify-book.md": "b24298fdcad3d4786e8d2ac1c8d239600dcfd500ee229c60fd12292bddc7cc9a",
+    "references\\capabilities\\criticism-etiquette.md": "6407094eebf87ccf114e735c00a038f46025313795831a37f7ec122a65523dcc",
+    "references\\capabilities\\criticism-gate.md": "f18e81fd234e3e26fc31676c7f56f547924ffc5ec22d68f7aafb05dba50209d1",
+    "references\\capabilities\\external-reading.md": "a1a2b7da926e937210eb955fcdb8a7f7c6302309a58c95eb0aa81de48fd8661d",
+    "references\\capabilities\\fiction-reading.md": "53448f853a11dcf868f760d198ddaf4ee7a8a820b8f157f591824a37933fb005",
+    "references\\capabilities\\four-point-criticism.md": "436b1d5a7f9cbfbc69a1045eebce481a6e7f8852bee007f3f61daf13ce0848bc",
+    "references\\capabilities\\four-questions.md": "25031413d18838ab45a70527f0f9837137d014dc0d9e16897b511692e3bf7789",
+    "references\\capabilities\\history-reading.md": "bd5b1282dc68b4c4ff1946c333e3653aa130c5bc41571cf847fb73ac6da5bf17",
+    "references\\capabilities\\philosophy-reading.md": "12abbdeae8f0ade63cb063d46409ffffa4355cbbfe0ccdc3c09ba8ad66928fcd",
+    "references\\capabilities\\practical-book-reading.md": "e7a11e1f655f71b805262fb03d9f95739715124227c4aa50a479bee5f8827a59",
+    "references\\capabilities\\proposition-extract.md": "4152450c4c69dd2025cfd10f87b8a8c95ff086c9462844c8bf3d3611ad0c36da",
+    "references\\capabilities\\science-reading.md": "86acac2841b528c16c0eb6723fd1de97f7c8903d59a3fd9f4c7b4266c2d639d2",
+    "references\\capabilities\\structural-reading.md": "adf025f59e72d047c38fe01bf5df0a65011b925f9f35d61374e6099a4b2d12c6",
+    "references\\capabilities\\terms-with-author.md": "70d9f17f588ce3bc5a9502c2c571ea5f6255cc208cb2105dd24f1e2bb0d7cb8a",
+    "references\\capability-index.md": "841a0b043a2e95124aa597f845b96e2723d6f0580428ec62a683ec65bce5e520",
+    "references\\cheatsheet.md": "09a0b935e668698dd7379491a35971da5342ecfd50c4e4e3938de897e27b8c29",
+    "references\\glossary.md": "9cb483dd0f0a7d3cf3d319f4655911cdbba2cde1203a5feaa3ec3b08cb722bc6",
+    "references\\overview.md": "7035b0749d97dc3393f0abc844ed4ad3182f7efe2e2f08cd31b27821c390b6d3",
+    "SKILL.md": "68d19593bea6ae7a965afb34e068c015d2b790c5d15a06f5263194805692cd47"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.how-to-read-a-book",
+  "bundle_sha256": "7949665a6295f1e5d7130845b69aee3422de583bfb15ee5d711eba0ff5bf9df2",
+  "variant": "single",
+  "run_id": "run-20261127-030242-ec72a0",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 7,
+    "capability_count": 16,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 7 个晋级 Skill，共 8 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

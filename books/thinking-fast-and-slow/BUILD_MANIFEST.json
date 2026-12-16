@@ -1,0 +1,49 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\anchoring-counter.md": "0bf998e60dcf333c31f8ae2ad378e26754070a6c9776aee791b1579182c4638e",
+    "references\\capabilities\\availability-check.md": "ca76875fb9af660840fe01692ae6825bf48d3edabb86599cccd0f8538a0d5dc8",
+    "references\\capabilities\\base-rate-causal.md": "07547c29d8bdfb48e4afafe8ac7b3926bd2d7e190eab09f56abc6f2814f613ab",
+    "references\\capabilities\\cognitive-ease-audit.md": "c10b8b885dde27a5b3cf0622cdf0bb92225e071c88f963e318fc6d948dd02828",
+    "references\\capabilities\\conjunction-check.md": "bcee4711bc2437acecce0729899e7411e3cafd7b031e23a4892486127965d3d2",
+    "references\\capabilities\\endowment-risk-policy.md": "b014aa1eb0769efa4ee19284d754c1fd3be5ec6f323224353fce382a170c9bad",
+    "references\\capabilities\\expert-intuition-gate.md": "b41d86849d5ccb3fd91adc2e23ab94e3896b6e671200587449c3f0518df4d8f3",
+    "references\\capabilities\\formula-over-intuition.md": "a62275e7edd506cd4f600668bd57b41a49e8f91c02a033dbfbf5f64955e7af42",
+    "references\\capabilities\\framing-architecture.md": "033aacad385bc9ece0a7579ea9ec405886a9ad9029580ae19d270b50dffc60c3",
+    "references\\capabilities\\outside-view.md": "e6bb6330528208ab89cc3d9522ed847fcf6517704e891212cd7a6a4dcaf39f89",
+    "references\\capabilities\\premortem.md": "be3b583796f8faa374d5141998e98d01199f45d2fc2626fc39abf7a3a940ca99",
+    "references\\capabilities\\prospect-diagnosis.md": "1de3af1ec387d84fd99435d5719200af1ac3762fd838ae76effd32132d0829f1",
+    "references\\capabilities\\regression-correction.md": "6f149538a30ab96a8ab6be6220ae0480e498490ba7a929568d07098b9d65073e",
+    "references\\capabilities\\representativeness-bayes.md": "ff186472888758bc6cbb0e4b0edf1bad0069b36fe62bcc5aa6b9e3a8d2a274bb",
+    "references\\capabilities\\small-numbers-check.md": "e9fe60c3092f5247ad94d8357addb6f9a8935853458c4bafca8cd488ec2fb4d6",
+    "references\\capabilities\\structured-selection.md": "4dc648da85b933ddfeb042bf7eb97427f7076c2b54332b673bfe99b52b15f9c2",
+    "references\\capabilities\\sunk-cost-stop.md": "eddc4cf7b5a1d0896460d6abfc44d874df56c623133de14519a7577eae8fa3a7",
+    "references\\capabilities\\system1-speedbump.md": "d3e38ced46b0090d92be31505c0ef50cf16535cd3020571e0128c0c32033d25d",
+    "references\\capabilities\\two-selves.md": "dd52377f5e540a00559db215744e62f5e069c25d7b100050896c0c3fa206d708",
+    "references\\capability-index.md": "7b01d6da7db02fdcfe8133b6b3e97ec0f2243113933cc898b965396c5f137735",
+    "references\\cheatsheet.md": "c394c0a2e10839378d183639618c87432a78252c2b0bc673efb3b01bcf7f76e3",
+    "references\\glossary.md": "e2959b5a8c67fb2d48b757c32e0ece5cb8f3cc2d6fb63f6e10e1974433ccab0a",
+    "references\\overview.md": "459eaa037bc75ef47a81a3746469cdbfeb0a0c0ec2eafb41ebf9b48ab3055657",
+    "SKILL.md": "5aabef8b910f2980322087226da914e36146167183a3dc69108b50a5696fc4f9"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.thinking-fast-and-slow",
+  "bundle_sha256": "327e47d190eb37df6be1cf632485b803ccec165fcf77cb86db598e8b842e3e84",
+  "variant": "single",
+  "run_id": "run-20261130-222324-dd2b64",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 7,
+    "capability_count": 19,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 7 个晋级 Skill，共 8 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\apply-with-boundaries.md": "0725f2da89755a6ded7ca6f5498537c1114a5c9ffb9e73e83f70be052f8acc48",
+    "references\\capabilities\\begin-with-end.md": "f0a0d050699eca81af672f28cf5ff7976927c4ebb6c697032a3998ed424b22a0",
+    "references\\capabilities\\character-vs-technique.md": "f96aeae8dc1b840398d8b2cf91ac82cf89c6575f26b05a672048bc82094f9325",
+    "references\\capabilities\\circle-of-influence.md": "230ab146cf97c796d39a4e921770da7bac8a0c60faa3cf0d68aa44f5bc0f9dd5",
+    "references\\capabilities\\diagnose-before-prescribe.md": "270b2aa6b7fac27c8abc39532436d9e986843b654a808c482100db5ec5cf0e46",
+    "references\\capabilities\\emotional-bank-account.md": "1abc58acbd9eca4cedbee905cfbd0307904a2fa854f8917f4b4f349a8ea257dd",
+    "references\\capabilities\\four-dimensions-renewal.md": "be7a585482f6755c5ac073c537fa3420a6f2b9eb7b39da26f9f651b25135bac2",
+    "references\\capabilities\\inside-out.md": "ba70e9e41637c93d1a969bb03eae41c5ff6cf0e8897770a2a96f73666bedb1a1",
+    "references\\capabilities\\paradigm-shift.md": "12c7e063de87778a6e4cdd9b4bd4cd1272696da9c2759f9f742594ce15fbccbf",
+    "references\\capabilities\\priority-scheduling.md": "8e9782a012b1e2320ad747deeedc560af14af638ed808605aa052334020adc0a",
+    "references\\capabilities\\quadrant-ii.md": "ac7a41b2f9e1cf614d4b9f72113ef5522e4fce46493b6f92ab5de76acb14698d",
+    "references\\capabilities\\stimulus-response-gap.md": "2870c830ba28b371cd9c6e10d462149465a15b1f29cc0d7594b3ce5e198e501a",
+    "references\\capabilities\\third-alternative.md": "0038c7d19d99c1bd318274b2f30cf63c9d3bd9c2c9a9e698d617d0e1501df076",
+    "references\\capabilities\\win-win-or-no-deal.md": "8529cc6ba9cfbc5dad1149fbf45fccad40ae3a3220e34b642c87e8a6bb20ab99",
+    "references\\capability-index.md": "f943e6d518d4da338a7f35a3bf4d2268be7de1b02f46e0a28cff45c74cb3f84f",
+    "references\\cheatsheet.md": "14a1b4ea418f7cb0619878cceca4b1b8e60e9835c463a0ba461fd2d57857cd7c",
+    "references\\glossary.md": "6ebf69a5e0cc71375e9dfc79ce4620bc1ab96a5a070bbfca0f920ba9cef60faf",
+    "references\\overview.md": "a1807d8f20395e539510a6ec248a0be48667c6092b86d1cdd2bc56d32d402a42",
+    "SKILL.md": "23d663442e42a7383d39773ebf5126a3c8d4ce3ac3770d3ddbf466351336ee6c"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.seven-habits",
+  "bundle_sha256": "f312192762ebf226d01c350f5af6af872dc43af88f0eeaefad2bd6068fcd877c",
+  "variant": "single",
+  "run_id": "run-20261206-230212-086281",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 10,
+    "promoted_count": 10,
+    "capability_count": 14,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 10 个晋级 Skill，共 11 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

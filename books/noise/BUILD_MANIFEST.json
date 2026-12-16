@@ -1,0 +1,47 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\aggregation-independence.md": "604cec5cbe7334b71ea686848a6a67b2fc63a55bc9f31da7e30eaaf0926c01ee",
+    "references\\capabilities\\apply-with-boundaries.md": "c1570aff71bb99f97a403cb306a4c1a20ae5633cd7d2f2b3e3148880fa7882b5",
+    "references\\capabilities\\blinded-discussion.md": "28254919f8e70ebb9fbb212c8e4ffdd6a8b0edcaf3ee4e4cdf23bbb602f1d8d2",
+    "references\\capabilities\\decision-hygiene.md": "bd5a3db3f30a8253b21819e8f9667deb40f6fb2fd3174357ece2e6cd15da5c1e",
+    "references\\capabilities\\evaluative-vs-predictive.md": "4a6ff77a1e9d5320c7d61b2fb255dcdeec53aab720f874d858bad8956d07f3e2",
+    "references\\capabilities\\info-sequencing.md": "8add0cdc67c69126c2b741c483313469a05806e0b6c9180ae3445d090498808e",
+    "references\\capabilities\\judge-model.md": "ab8320325c52dd9ef3529405bdb5378a4c729f432220d61411bced7f0dfb4a6a",
+    "references\\capabilities\\map-protocol.md": "c9d99f601c536356a4102cd61594092548e6122f63781b239336e9439f48730c",
+    "references\\capabilities\\matching-operation.md": "e838b5aa455f98701f1181e0a3269ed73ce25ac3a912037286edfe43f5ac6d2a",
+    "references\\capabilities\\noise-audit.md": "13ad4a88c2a1ce537808ae493a0b734affdcf3b65af6fb3d48e7e3a91cf2a869",
+    "references\\capabilities\\noiseless-rules.md": "287e3fb223d8690c9c31053e0902789c6a59731452387f26db8a28b6653edc85",
+    "references\\capabilities\\objective-ignorance.md": "9bb274a8e6ac9fa0a13c5e7702fe1460c1792c1e9b3731b22ce6d12c1bacb39b",
+    "references\\capabilities\\occasion-noise.md": "907a4d3c578f578c8917e4a12c750367fce926705de1598fb4bd03c419bb356c",
+    "references\\capabilities\\pattern-noise.md": "d095feed6e76ee80be534ce3b0034fd75b4258460b5e5b4232e7c574cb954d66",
+    "references\\capabilities\\predict-correction.md": "801fc42b52ad265f1dc96d754c94c6565b4bb0125e319d05b973cebe5c87fe4a",
+    "references\\capabilities\\rules-vs-standards.md": "aff15442cbda68492cb735cfa6419e5315a27f946624d7f918ab80fb458af006",
+    "references\\capabilities\\scales-choice.md": "b7ab259c34ed50a369787b6360df0197c7f8e0730b339bcbb4f7a1137089097b",
+    "references\\capability-index.md": "6b9c350d5d0a89d8f7eba5c8932a9278b67ef27b3a1d06038061e63cf5414117",
+    "references\\cheatsheet.md": "992dafd21359d1ffc7630965778006bb0098e2623955bc86bf32d7d17757e8ef",
+    "references\\glossary.md": "acafe3ca01fe1c2b253ca5abc94479e7f90384ae409c35d74b8c5a5df2116762",
+    "references\\overview.md": "d376523c9073781c66741f8f74aab6f37f4c619a22e6d056ec422423c58b8fe8",
+    "SKILL.md": "134a9085f1e9bb8544eac7108732731b2ee281ab8c31ab4945ecd3cb0282b161"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.noise",
+  "bundle_sha256": "631460a7421b824fa182e9d884171c324d4a595186f3a0d008a32bcd71438f06",
+  "variant": "single",
+  "run_id": "run-20261213-051059-61db9b",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 14,
+    "promoted_count": 14,
+    "capability_count": 17,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 14 个晋级 Skill，共 15 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\analogy-transfer.md": "85e73998008e712f3437362b4d62d24536a80912aa539b7fa2b06140abcf81ce",
+    "references\\capabilities\\axiom-layering.md": "6f984f1d433de62752f251de8f59003b8e12b2d2b9dee5cea8c78e59abcc333f",
+    "references\\capabilities\\case-analysis.md": "7dca2462cabaa48164afbe9799399d13c42ac0fc4ef68f3b961a61ddf23cda63",
+    "references\\capabilities\\construction.md": "d9165bc7a433f58291c438817f33bd2078b2f2437f85f9687dc3f57c0aebba34",
+    "references\\capabilities\\deduction-chain.md": "c972a503637935d274a4073f9d9ce8e334a3df3ce3c5ced87d05353c69733197",
+    "references\\capabilities\\magnitude-comparison.md": "4584436bddef296cccfee74c812227f4f11996777ec9ce0bc19b4e562f614d52",
+    "references\\capabilities\\reductio.md": "39e2b7eb26c6364155c9c37a4ea4798f1926baf9cdf0ff75da099783792552e5",
+    "references\\capability-index.md": "f76d4030dfeae410e9f22a92e73e3e35ffd3f8ce6e4e74301ee1a3d8587bf05a",
+    "references\\cheatsheet.md": "2ba1a927fc50913defd5d98cc42df73711a4cec8436d99eea1c13dc92d2b5c8a",
+    "references\\glossary.md": "61da10e2a8520bee9bb3163f23ba08b9361b627771c367ac23b69ff4fae4cf6b",
+    "references\\overview.md": "e275cc7ef5809add69ba1ef50ac25b6580685ac2f075b5df7f731122e7238fab",
+    "SKILL.md": "2ef126a7e518d269da7326d2d45161c60046b01f05b0dcc1c5c79cc7f2a78069"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.euclid-elements",
+  "bundle_sha256": "748b63b01eac2ba56d7dcb150dc95f226e3c7e883f3714155e3a77f77275a626",
+  "variant": "single",
+  "run_id": "run-20261205-223421-f38384",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 5,
+    "capability_count": 7,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 5 个晋级 Skill，共 6 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

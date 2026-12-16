@@ -1,0 +1,48 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\ambiguity-aversion.md": "37895104456fb63835ea78155d89ed15604d7ae9eedb2c6255ced328ccbd4384",
+    "references\\capabilities\\apply-with-boundaries.md": "669c6a80405c6c756c2f5f1a0744ce52fbb56c371ca4d39e08c2c2839f85061e",
+    "references\\capabilities\\close-doors.md": "a5fc6c79d4e6830cccab65b2a721d90325176381ff4ec64833caa2a3a9b94f7a",
+    "references\\capabilities\\confirmation-bias.md": "5935cc5730b3b38480b5a0d023f024ea87528186ef60bcbfe891024e7a96f830",
+    "references\\capabilities\\decision-fatigue.md": "0007ee8f59c69bc95e5038963e208ec8f386bc7705d79fdb9a0c9aaa7fd928a6",
+    "references\\capabilities\\feature-positive.md": "18703f6a1fb98948c1610b0f042765229bd729c0dd4eb4e919dfc5c67d4a3f33",
+    "references\\capabilities\\hindsight-bias.md": "d11d30a1560a0f1c96615a6191fd617f911b4f1498dce786b3a25c1ba2362bac",
+    "references\\capabilities\\incentive-superresponse.md": "6d8ada85b39496b594498bd156391543eec83ed7d7de9be95e4d00a6fe63c49b",
+    "references\\capabilities\\intention-to-treat.md": "f07c18b8d8f32633f3b8668980e7e94a350fb01af12cac012166115a194106a6",
+    "references\\capabilities\\motivation-crowding.md": "632ce67fb751c91853c446a49409aec27df14809c95c9f2e3348b12fa4bda010",
+    "references\\capabilities\\news-illusion.md": "3f5ed1a30c5af3ffcfff733492e400b1b98c5024787662302ad9f770abebc511",
+    "references\\capabilities\\omission-bias.md": "341f0c6b858335334dc11af8976e4ccaa63142ca8362eb4d888d85d434b1a7f3",
+    "references\\capabilities\\outcome-bias.md": "3bf6584a95f86ca60a3b71a33c760d1579089f777ead32e533aa9363ad1134f9",
+    "references\\capabilities\\overthinking.md": "e9fbbb30d874503cae635ec6810ea2abbe16073bf5670c5a537c1dc67f1f3aa1",
+    "references\\capabilities\\social-loafing.md": "356d28f1f6563e85d74ff6e28f6d1171a9712f9eba59abd071e388deb07e487e",
+    "references\\capabilities\\sunk-cost.md": "4b17f4dae216b0bf08e2271364b14edde3e13244eeacef3a8427af46552f2235",
+    "references\\capabilities\\survivorship-bias.md": "77bde675f489e69379934834b5f793d622690f0a653438924be24477f6746fc8",
+    "references\\capabilities\\via-negativa.md": "5d122bc82d562b07cfae26bb1365bf94cc515b2eaf6bf4b875450f1bdd8d2911",
+    "references\\capability-index.md": "a4ad71ba26567d91f5cdca3fdcb0507af081220a479da636a63fdc251a480aef",
+    "references\\cheatsheet.md": "e495eeb9631a5e51f69b4c94190d984a4b980f475437464f4405e6e282274372",
+    "references\\glossary.md": "b8451a4844a712e7274a8266fe237dacc306663b9f41ed0948f7713cb50c9dd8",
+    "references\\overview.md": "601100736446710c22b4987d15492030a95b79f5acf8e094c4cef8b5ceaa6dcb",
+    "SKILL.md": "d55e5dac64b28fc4e47aa6da1481c7e24dd154172becd7ced49739dd36c6e01e"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.clear-thinking",
+  "bundle_sha256": "ee351cba95cb45544a8e6cf05c893ce16ef13254edc1da1b93c24cca45f67b0b",
+  "variant": "single",
+  "run_id": "run-20261213-143818-ea0a87",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 14,
+    "promoted_count": 14,
+    "capability_count": 18,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 14 个晋级 Skill，共 15 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

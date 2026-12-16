@@ -1,0 +1,41 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\authority-two-questions.md": "c1e95f55473dc4f5b8ae4fa50efbcdd7deb26aed2267650780f233f3f9265f66",
+    "references\\capabilities\\automatic-consent-defense.md": "feaecbf957f2cde0a13299f182d4b03a7e2a11cefef56ce5f573a9a31211ce15",
+    "references\\capabilities\\commitment-ductility.md": "20ad24939836a0af52794ab09cc2800be6f856c1281b196a203dced3229a4d2c",
+    "references\\capabilities\\commitment-trap-detection.md": "ecf118d907895e23f911a853a85f0f36fc3c32231a1a4c8c98fab62ac8679330",
+    "references\\capabilities\\defense-boundary.md": "ec393508a71815fc762ad505ddf3352016d8000e1f4878bf9c2fed80e8740cfc",
+    "references\\capabilities\\emergency-clarity-call.md": "80eab83b9cde68c919bf8af1fc6040f1ffcca52329f59f3b69685a0cbd0f8d93",
+    "references\\capabilities\\liking-factor-audit.md": "28bf8ebbf7b5eae72f282b84b62bc9d95b7e6a88df12538ba39821c3b05b163a",
+    "references\\capabilities\\reciprocation-defense.md": "25beafc4817e9c5c065f6d823f975ea20f31dc876de53671ab6b67f8cb8e6768",
+    "references\\capabilities\\scarcity-brake.md": "97c25d6fda0d0fbe5c1506d4ad8dfd88a83437316b0d4adca27edc06ea643b4f",
+    "references\\capabilities\\social-proof-audit.md": "2359769a41d3241d48dc83298ac4a4a5111c1310891507d0354e4d6504ccff66",
+    "references\\capabilities\\trigger-feature-audit.md": "1332611c200377fafe180a0abb046a6ea294e2d4941bd4d3d8e0c6b3cc64e325",
+    "references\\capability-index.md": "2bcc486dd7faea053f3f4760c50814d43646996298ec084f9f1b81559f5a1f7e",
+    "references\\cheatsheet.md": "021b93b00ae9729ab0315887005425448a8d5f92366e4ea0ed20a7f487261bda",
+    "references\\glossary.md": "f61492b6802628d4691e7fbc56713e14671434c41407ca05e45fcd2ec8d7d1a9",
+    "references\\overview.md": "4144c468f69560c1aa840a46990ceef594d1c92959e15f0b255fbead27d78a39",
+    "SKILL.md": "0940d0f5d054e455b09b6b03fe7bd27f64e42013e842a1cc9222d1355551f6e0"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.influence",
+  "bundle_sha256": "16447bc0b9fe4b2899453be309792de2ece7694e44c7474b76a6225eae91e1d5",
+  "variant": "single",
+  "run_id": "run-20261201-204335-02de2d",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 7,
+    "capability_count": 11,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 7 个晋级 Skill，共 8 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

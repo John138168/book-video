@@ -43,6 +43,25 @@ alma skill create "书与视频蒸馏流水线" --file SKILL.md
 
 `SKILL.md` 里已固化：本机 Windows 环境坑（Python venv、参数名、远程 schema、编译路径基准）、盲测三轮规矩、版本与边界护栏、HyperFrames 定位坑、片尾文案禁令。引擎细节回上面两个 skill 取，不在这里重复。
 
+## 已蒸馏的书 skill（`books/`）
+
+用这套流水线蒸馏出的书 skill（single 模式，每本 1 入口 + N 张能力卡 + references）。每个目录可直接放到 `~/.config/alma/skills/<slug>/` 安装。
+
+| 目录 | 书名 | 版本 |
+|---|---|---|
+| `books/clear-thinking` | 清醒思考的艺术 | — |
+| `books/euclid-elements` | 几何原本（Casey 删节版） | Cornell 扫描本 |
+| `books/euclid-heath` | 几何原本（Heath 全集版） | Heath 1908 第二卷 |
+| `books/how-to-read-a-book` | 如何阅读一本书 | 1940 英文初版 |
+| `books/influence` | 影响力 | 1984 英文初版 |
+| `books/kuhn-structure` | 科学革命的结构 | 1996 第三版 |
+| `books/misbehaving` | 错误的行为 | 2015 英文初版 |
+| `books/noise` | 噪声 | 2021 英文原版 |
+| `books/nudge` | 助推 | 2008 英文初版 |
+| `books/seven-habits` | 高效能人士的七个习惯 | 1989 初版 |
+| `books/superforecasting` | 超预测 | 2015 英文初版 |
+| `books/thinking-fast-and-slow` | 思考，快与慢 | 2011 英文原版 |
+
 ## 许可证
 
 仅供个人学习/研究使用。蒸馏产物中的原文引用版权归原作者与出版社；引文一律自译且限量，不倒灌现成译本。

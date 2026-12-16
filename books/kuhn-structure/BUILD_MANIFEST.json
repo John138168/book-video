@@ -1,0 +1,41 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\anomaly-discovery.md": "209f7286d2f45166523ae3cbc7a93a482b79b1c5273ff89445bacfca4f8ed9f1",
+    "references\\capabilities\\crisis-diagnosis.md": "28780ad2f954830e81e5fc86f6933f46c0b27fc0161231dbacb09df898192f5b",
+    "references\\capabilities\\heuristic-boundary.md": "ff7cd8f7190786e56d225ca09894d1d4fa199c200fc532ff26d455cf2aff346c",
+    "references\\capabilities\\incommensurability-map.md": "8c3407b49d331d28c16fa611d8c6365674a51016749b16723b92cf4c67b41a66",
+    "references\\capabilities\\paradigm-choice.md": "c8d2380c88caf076be986877c2c0553c8726df2c74c273c8c5d257452739980b",
+    "references\\capabilities\\paradigm-identity.md": "e835dd0fd2935dd56ac1d0cea47c054beedf4b5055a5c23706f04af644c2136c",
+    "references\\capabilities\\postscript-calibration.md": "ed884b5b84c2e768ad279d54e223878f7da738566a9ba1e1a9b4af84ca02fc3b",
+    "references\\capabilities\\progress-judgment.md": "8e8a1999a63901896c0fee44614f589712f068dea68595733fa1cc937ca6711d",
+    "references\\capabilities\\routine-work-coding.md": "a71ea5a8414abbd281f98083c1e767792a8a056979ee2ea435ec37d00b35bffe",
+    "references\\capabilities\\stage-diagnosis.md": "05718ae8a5681d42609bf39fee9cfd6e3ec1ca7c0e7c8eaf4a6f92fb4d912394",
+    "references\\capabilities\\textbook-narrative-audit.md": "e06a205b73614c79688b0a4def37ec0864c89de1a7b05bfc9f9f3f9c7a135105",
+    "references\\capability-index.md": "de4e7ed0edf9cd9942540a80ef33dfe38bab2c5ee1dccd8a3ef9314974c3bd6c",
+    "references\\cheatsheet.md": "5a400d2db89e9a26b146605a4ad02447314ace435510e5135f1a89ff14679fa8",
+    "references\\glossary.md": "0a87c4206f40c350e6ea6a60ee64a5367e5d531112ffcf675bc9b100832ee05f",
+    "references\\overview.md": "6c751bef4a108f1253781bb429b88c6de2bc6ea3a4e1dbc033e709e703031966",
+    "SKILL.md": "927767fe25d4d8f2462db204b8fd19a2c59f1d9936b2fc567cddab02069db3d0"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.kuhn-structure",
+  "bundle_sha256": "4a45bf235226e2134dee914b8e00402b1471ed515eb1c1be09f8cf713652ead4",
+  "variant": "single",
+  "run_id": "run-20261203-000002-33f124",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 7,
+    "capability_count": 11,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 7 个晋级 Skill，共 8 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}
